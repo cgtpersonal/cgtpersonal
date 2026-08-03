@@ -14,7 +14,7 @@
 | [`ai-recruiting-playbook`](https://github.com/cgtpersonal/ai-recruiting-playbook) | Boolean libraries, sourcing frameworks & SOP templates for LatAm → US hiring |
 | [`employee-lifecycle-framework`](https://github.com/cgtpersonal/employee-lifecycle-framework) | Full HR operating model — onboarding, lifecycle, offboarding — for global orgs |
 | [`executive-ops-playbook`](https://github.com/cgtpersonal/executive-ops-playbook) | EA & ops systems for multi-venture executives: SOPs, CRM workflows, AI stack |
-
+| [`chief-of-staff-playbook`](https://github.com/cgtpersonal/chief-of-staff-playbook) | Finance + people ops playbook: invoicing/collections, hiring, executive dashboards, briefing formats |
 ---
 
 ## 🛠️ My stack (yes, HR people have stacks too)
