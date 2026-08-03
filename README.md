@@ -1,6 +1,6 @@
 # Hi, I'm Claudia 👋
 
-**Recruiting Ops & HR Leader · AI-powered hiring systems · LatAm → US talent placement**
+**Chief of Staff · Recruiting Ops & HR Leader · AI-powered hiring systems · Global talent placement (LatAm, US, EMEA, APAC, Middle East)**
 
 > *20+ years turning chaotic people operations into actual systems that work.*  
 > *Currently: making HR smarter with AI tools, SOPs, and a lot of Boolean logic.*
@@ -26,8 +26,8 @@
 
 ## 🌎 Where I operate
 
-**USA · Canada · LatAm · EMEA** — remote-first, always.  
-Industries: Real Estate · Tech/Startups · Consulting · NGO · Consumer Goods · Banking · Beverages
+**USA · Canada · LatAm · EMEA · Middle East · South Asia — remote-first, always.**  
+Industries: Real Estate · Tech/Startups · Consulting · NGO · Consumer Goods · Banking · Beverages · Digital Marketing Agencies
 
 ---
 
