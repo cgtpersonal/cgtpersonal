@@ -20,7 +20,7 @@
 ## 🛠️ My stack (yes, HR people have stacks too)
 
 `ATS / SuccessFactors` · `Boolean Search` · `GHL` · `Google Suite` · `Notion` · `Canva`  
-`ISO / SOX compliance` · `AI prompt engineering` · `HTML/CSS` · `Netlify` · `Apps Script`
+`ISO / SOX compliance` · `AI prompt engineering` · `HTML/CSS` · `Netlify` · `Apps Script` · `Clickup`
 
 ---
 
